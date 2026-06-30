@@ -1,4 +1,4 @@
-# Weather MCP Demo
+# Custom MCP Client Server Demo
 
 A minimal Python MCP project demonstrating a local MCP server with custom tools and an OpenAI-powered client.
 
